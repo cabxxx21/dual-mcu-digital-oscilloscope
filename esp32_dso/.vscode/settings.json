@@ -25,5 +25,7 @@
     "--query-driver=**",
     "--compile-commands-dir=/home/cabxp/Documents/projectstm32/dso/osciloscope/build"
   ],
-  "idf.currentSetup": "/home/cabxp/.espressif/v6.0.2/esp-idf"
+  "idf.currentSetup": "/home/cabxp/.espressif/v6.0.2/esp-idf",
+  "idf.port": "/dev/ttyUSB3",
+  "idf.flashType": "UART"
 }
