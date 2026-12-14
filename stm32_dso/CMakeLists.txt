@@ -9,6 +9,11 @@ set(LINKER_SCRIPT ${CMAKE_CURRENT_SOURCE_DIR}/ld/linker.ld)
 
 add_executable(file.elf
     src/main.c
+    src/rcc.c
+    src/gpio.c
+    src/timer.c
+    src/adc_dma.c
+    src/spi_slave.c
     src/system_stm32f4xx.c
     src/startup_stm32f401xc.s
 )
@@ -22,6 +27,7 @@ target_include_directories(file.elf PRIVATE
     src
     cmsis/core
     cmsis/device
+    ../shared
 )
 
 target_compile_options(file.elf PRIVATE
