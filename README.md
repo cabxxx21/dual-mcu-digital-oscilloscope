@@ -42,12 +42,5 @@ dso/
 ├── shared/
 │   └── protocol.h
 │
-├── oc/
-│   ├── dbg.cfg
-│   ├── dso_prompt_revisi2.txt
-│   ├── esp_phase_now.md
-│   ├── flash_log.txt
-│   └── stm_phase_now.md
-│
 └── README.md
 ```
